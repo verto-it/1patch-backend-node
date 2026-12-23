@@ -1,3 +1,7 @@
+> [!NOTE]
+> AI was used during the development of this project to assist with implementation, debugging and documentation. The overall architecture, design decisions and project direction are my own.
+
+
 # 1Patch Backend Node
 
 
